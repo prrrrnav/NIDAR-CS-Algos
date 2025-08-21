@@ -1,0 +1,4 @@
+mavsdk
+numpy
+scikit-learn
+fastkml
